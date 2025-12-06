@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 1240px;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+.bgimage {
+    background-image: url(./main-screen__bgc.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bosh {
+    text-decoration-line: none;
+    color: white;
+    margin-left: 50px;
+    align-items: center;
+}
+
+.btn {
+    padding: 7px 15px;
+    border:none;
+    color: white;
+    border-radius: 50px;
+    background: linear-gradient(to right,#C89AFC,#7C6AFA);
+}
+
+.soz {
+    color: white;
+    font-size: 50px;
+    margin-top: 170px;
+    font-family: monospace;
+}
+
+.karopka {
+    display: flex;
+    gap: 30px;
+}
+
+.span {
+    font-size: 40px;
+    color: white;
+    margin-left: 5px;
+}
+
+.soat {
+    background-color: #121212;
+    width: 90px;
+    height: 80px;
+    color:grey;
+    padding-left: 20px;
+    margin-bottom: 300px;
+}
+
+.tana {
+    background-image: url(./f29322689ebc5c623ebd4414f6979a619bf4314b.png);
+}
+
+.sec {
+    padding-top: 200px;
+    margin-bottom: 100px;
+}
+
+.kar {
+    display: flex;
+}
+
+.text {
+    color: white;
+    margin-left: 50px;
+    margin-top: 70px;
+}
+
+.savol {
+    color: white;
+    font-size: 40px;
+}
+
+.sarlavha {
+    margin-left: 300px;
+    color: white;
+    font-size: 40px;
+}
+
+.flex {
+    display: flex;
+    margin-left:150px ;
+    color: white;
+    gap: 50px;
+}
+
+.display {
+    margin-left: 200px;
+    margin-top: 100px;
+}
+
+.wrap {
+    display: flex;
+    color: white;
+    align-items: center;
+}
+
+.sani {
+    font-size: xx-large;
+}
+
+.div {
+    display: flex;
+    color: white;
+    gap: 100px;
+    justify-content: center;
+}
+
+.ism {
+    margin-left: 20px;
+    font-size: 20px;
+    font-style: oblique;
+    margin-bottom: 5px;
+}
+
+.malumot {
+    color: grey;
+}
+
+.btn2 {
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 13px 17px;
+    margin-left: 45px;
+}
+
+.margin {
+    margin-top: 100px;
+    padding-bottom: 100px;
+}
